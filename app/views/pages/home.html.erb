@@ -1,0 +1,10 @@
+<% @classes_for_body = "bg-gradient-to-b from-blue-700 to-red-100"%>
+
+<div class="w-full flex flex-col items-center min-h-screen">
+  <h1 class="font-bold text-7xl text-red-100 font-header">HopeAcademy</h1>
+  <p class="text-xl mt-2 text-white-700">Um app de rede social criada com Ruby on Rails & DaisyUI</p>
+  <div class="mt-4 flex items-center gap-4"> 
+    <%= link_to "Entrar", new_session_path, class: "btn btn-primary" %>
+    <%= link_to "Criar Conta", new_session_path, class: "btn btn-secondary" %>
+  </div>
+</div>

@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "./daisyui.js";
+
+@font-face {
+    font-family: 'DaddyPig';
+    src: url('/DaddyPig.otf') format('opentype');
+  }
+
+@theme {
+    --font-header: "DaddyPig", "sans-serif"
+}
